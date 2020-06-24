@@ -1,1 +1,1 @@
-Welcome to the k8s wiki!
+Kubernetes 공부한 내용 정리해주세요~
