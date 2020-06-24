@@ -1,1 +1,1 @@
-1. 쿠버네티스 관련 개념
+1. "쿠버네티스 소개":https://github.com/dogyung/k8s/wiki/%EC%BF%A0%EB%B2%84%EB%84%A4%ED%8B%B0%EC%8A%A4-%EC%86%8C%EA%B0%9C
